@@ -52,7 +52,7 @@ Incluye en tu repositorio:
   - una breve explicación de tus decisiones (2–5 bullets)
 - `env.example` (sin secretos)
 - Código fuente completo
-- (Opcional) `IA_NOTES.md` si usaste IA (puedes basarte en `IA_NOTES_TEMPLATE.md`)
+- (Opcional) `IA_NOTES.md` si usaste IA (puedes basarte en `NOTES_TEMPLATE.md`)
 
 ---
 
